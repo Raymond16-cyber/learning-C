@@ -10,7 +10,7 @@ int main(){
 
     // SCANF
     printf("Enter your age: ");
-    scanf("%d", &age); 
+    scanf("%d", &age); // & means storing at the address of the veriable, here which is 'age'
     
     printf("Enter your gpa: ");
     scanf(" %f", &gpa);

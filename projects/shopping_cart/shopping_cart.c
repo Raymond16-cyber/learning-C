@@ -1,5 +1,9 @@
 #include <stdio.h>
+#include <string.h>
+
 int main(){
+
+    //SHOPPING CART PROGRAM------/
     char item[50] = "";
     float price = 0.0f;
     int quantity = 0;
@@ -8,6 +12,7 @@ int main(){
 
     printf("What item would you like to buy?: ");
     fgets(item,sizeof(item),stdin);
+    item[strlen(item) - 1] = '\0'  // Get s the length of the item and replaces it with a null terminator
 
     printf("What is the price for each?: ");
     scanf("%f",&price);
