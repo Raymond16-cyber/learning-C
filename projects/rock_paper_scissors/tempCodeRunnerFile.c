@@ -1,0 +1,1 @@
+rand() % (max_num - min_num + 1)
